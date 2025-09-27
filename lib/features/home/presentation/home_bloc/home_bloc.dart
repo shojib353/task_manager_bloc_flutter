@@ -19,5 +19,17 @@ class HomeBloc extends Bloc<HomeEvent, HomeState> {
         emit(HomeFailureState(errorMessage: e.toString()));
       }
     });
+
+    on<NavItemClickEvent>((event, emit) async {
+      emit(NavUpdatedState(index:event.index));
+      if(event.index==0){
+        emit(HomeLoadingState());
+        // add(LoadedHomeEvent());
+
+      }
+
+
+    });
+
   }
 }

@@ -13,3 +13,8 @@ final class HomeSuccessState extends HomeState {
   final List users;
   HomeSuccessState({required this.users});
 }
+
+class NavUpdatedState extends HomeState {
+  final int index;
+  NavUpdatedState({required this.index});
+}
